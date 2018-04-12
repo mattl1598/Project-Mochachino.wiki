@@ -1,4 +1,4 @@
-# Python text file:
+# Python text files:
 ## Initialisation
 
 > `file object = open(file_name, [access_mode], [buffering])`
