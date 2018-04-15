@@ -1,9 +1,17 @@
 # Python pt.5 - Lists
 ## List Initialisation
+### One Dimensional Lists:
 `list = []`
 
-To achieve a list with x number of elements:\
-`list = [0 for x in range(0,6)]`
+
+## If Statements
+You can check if a number exists in a LIST using the IF statement in the following manner:
+```
+myList = [1,2,3,4,5]
+
+if 3 in myList:
+    print("3 is present")
+```
 
 ## List Methods
 |Method|Description|
